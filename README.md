@@ -3,7 +3,7 @@
 <!-- Icons for Paper and Homepage -->
 <p align="center">
   <a href="https://huggingface.co/datasets/grandsmile/Generative_Coding_Dataset">
-    <img src="https://img.shields.io/badge/Homepage-UniCode-blue" alt="UniCode Dataset">
+    <img src="https://img.shields.io/badge/Dataset-UniCode-blue" alt="UniCode Dataset">
   </a>
 </p>
 
