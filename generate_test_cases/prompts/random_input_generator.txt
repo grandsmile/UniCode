@@ -1,0 +1,33 @@
+I will provide you with a programming problem description, and your task is to generate standardized test input samples using the CYaRon library.
+
+You need to complete the following steps:
+1. Parse the constraints on the input from the problem description, such as the range of input data, specific input constraints, etc.
+2. Write a function generate_test_input using the CYaRon library to randomly generate test inputs based on a specified problem size. The function should validate that the parameters fall within the specified constraints. If any parameter is out of range, the function should return None. If the parameters are valid, generate a random test input and return an input string (input_string).
+3. Write a function validate_test_input to verify whether the generated test input satisfies the requirements specified in the problem description. This includes checking the input data type and constraints parsed in step 1, such as range and other conditions. The function should take input_string as input and return a boolean (True/False).
+
+Output format(strictly follow)
+Part 1: Parse Input Constraints
+Specify the input constraints as described in the problem.
+
+Part 2: Code for Test Input Generation
+import cyaron as cy #cyaron version: 0.7.0
+
+def generate_test_input():
+    # set parameters constraints that meet requirements (e.g. 1 <= N <= 300)
+    ...
+    # Generate input using CYaRon
+    input_data = [
+        ...
+    ]
+    return "\n".join(map(str, input_data))
+
+Part 3: Code to Validate Test Input
+def validate_test_input(input_string):
+    # Validation logic
+    return <boolean>
+
+Note:
+- cy.Integer() is not supported; it should be cy.randint.
+- use cy.String.random instead of cy.String
+- The function generate_test_input() should not accept any parameters. You need to generate the input entirely within the function.
+- Generate code following the above format, without starting with ```python or similar markers.
