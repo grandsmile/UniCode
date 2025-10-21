@@ -1,5 +1,12 @@
 # UniCode: A Framework for Generating High-Quality Competitive Coding Problems
 
+<!-- Icons for Paper and Homepage -->
+<p align="center">
+  <a href="https://huggingface.co/datasets/grandsmile/Generative_Coding_Dataset">
+    <img src="https://img.shields.io/badge/Homepage-UniCode-blue" alt="UniCode Dataset">
+  </a>
+</p>
+
 UniCode is a novel framework that addresses the limitations of static, human-authored problem sets by automatically generating high-quality algorithmic problems and robust, contamination-resistant test cases. Inspired by biological evolution, our framework creates diverse and challenging programming problems through systematic generation strategies.
 
 ---
@@ -14,6 +21,9 @@ python run_benchmark.py \
     --max-workers 4
 ```
 
+* `--models`: List of models to evaluate
+* `--max-workers`: Number of parallel workers for evaluation
+
 To generate new problems and test cases:
 
 ```bash
@@ -26,9 +36,6 @@ python generate_test_cases_by_opt.py
 python filter.py
 ```
 
-* `--models`: List of models to evaluate
-* `--max-workers`: Number of parallel workers for evaluation
-
 ---
 
 ## 🏆 Leaderboard
@@ -39,22 +46,9 @@ python filter.py
 
 ## 🧠 Problem Generation Strategies
 
-UniCode employs three biologically-inspired strategies to create novel algorithmic challenges:
-
-### 1. Single-Problem Extension
-
-Modifies a seed problem to increase complexity (e.g., evolving *Two Sum* → *Three Sum*)
-
-### 2. Same-Type Fusion
-
-Combines two problems sharing a common algorithmic tag to create variants with similar logic but different narratives
-
-### 3. Cross-Type Fusion
-
-Merges problems from different categories to form complex hybrid challenges (e.g., *Palindrome Sum Pair*)
+UniCode employs three biologically inspired strategies to create novel algorithmic challenges: (1) Single-Problem Extension, (2) Same-Type Fusion, and (3) Cross-Type Fusion.
 
 ![Problem Generation Strategies](https://github.com/grandsmile/UniCode/blob/main/pics/problem_generation.png?raw=true)
-*Figure 1: Three problem generation strategies used in UniCode*
 
 ---
 
@@ -76,4 +70,4 @@ Our stress-driven pipeline ensures high-quality test suites without requiring gr
 4. **LLM Adjudication**: Resolves conflicts with powerful LLMs
 
 ![Test Case Generation Pipeline](https://github.com/grandsmile/UniCode/blob/main/pics/test_cases_generation.png?raw=true)
-*Figure 2: Stress-driven test case synthesis pipeline*
+
