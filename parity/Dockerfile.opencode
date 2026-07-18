@@ -1,0 +1,14 @@
+FROM python:3.10-slim
+
+ARG OPENCODE_VERSION=1.18.3
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ca-certificates curl git \
+    && curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
+    && apt-get install -y --no-install-recommends nodejs \
+    && npm install --global "opencode-ai@${OPENCODE_VERSION}" \
+    && opencode --version \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /workspace
+ENV OPENCODE_FAKE_VCS=git

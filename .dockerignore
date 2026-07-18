@@ -1,0 +1,7 @@
+.git
+upload_temp
+parity_data
+parity_outputs
+shahe_env
+__pycache__
+*.pyc

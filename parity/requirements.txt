@@ -1,0 +1,4 @@
+huggingface-hub>=0.30,<2
+numpy>=1.24
+openai>=1.0
+cyaron>=0.6

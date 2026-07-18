@@ -1,0 +1,6 @@
+upload_temp/
+parity_data/
+parity_outputs/
+shahe_env/
+api_usage.log
+__pycache__/
